@@ -7,7 +7,7 @@ aurInstall() {
 
 aurInstall "paru"
 
-paru -S google-chrome grub-theme-minegrub-world-selection-git win11-clipboard-history-bin
+paru -S google-chrome grub-theme-minegrub-world-selection-git
 
 sh ./grub-theme-minegrub-world-selection-git/install.sh
 sudo echo "GRUB_THEME=/boot/grub/themes/minegrub-world-selection/theme.txt" | sudo tee -a /etc/default/grub
@@ -15,7 +15,6 @@ sudo echo "GRUB_THEME=/boot/grub/themes/minegrub-world-selection/theme.txt" | su
 sudo grub-mkconfig -o /boot/grub/grub.cfg
 
 sudo miktexsetup --shared=yes finish
-kwriteconfig6 --file kwalletrc --group Wallet --key Enabled false
 
 git config --global init.defaultBranch master
 
