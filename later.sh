@@ -21,6 +21,7 @@ pacman -S base-devel linux-headers openssh sudo \
           vlc vlc-plugins-all `#vlc` \
           l3afpad `#notatnik` \
           noto-fonts-cjk noto-fonts-emoji noto-fonts `#some multilingual fonts` \
+          nerd-fonts `#some coding fonts` \
           7zip \
           ghc haskell-language-server `#haskell` \
           discord \
